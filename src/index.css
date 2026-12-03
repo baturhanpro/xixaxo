@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root,
+[data-theme='light'] {
+  --bg: #e8edea;
+  --fg: #16231f;
+  --hover: #cfd9d3;
+  --accent: #b4451f;
+  --on: #e8edea;
+}
+[data-theme='dark'] {
+  --bg: #0f1416;
+  --fg: #e6ebe8;
+  --hover: #1f2a2e;
+  --accent: #ff8a5c;
+  --on: #0f1416;
+}
+[data-theme='matrix'] {
+  --bg: #000000;
+  --fg: #00ff41;
+  --hover: #003b0f;
+  --accent: #9dffb0;
+  --on: #000000;
+}
+[data-theme='scarlet'] {
+  --bg: #c8102e;
+  --fg: #ffffff;
+  --hover: #a50d26;
+  --accent: #ffe3e8;
+  --on: #c8102e;
+}
+[data-theme='matrix'] main {
+  text-shadow: 0 0 6px rgba(0, 255, 65, 0.55);
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  transition: background 0.25s, color 0.25s;
+  font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+}
